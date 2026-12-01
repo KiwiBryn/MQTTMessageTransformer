@@ -9,7 +9,7 @@
   <Project Path="LightGBMMultiClassClassificationTrainer/LightGBMMultiClassClassificationTrainer.csproj" Id="312f6b1d-aca8-4be9-ad35-5a7858163cd2" />
   <Project Path="LightGBMRegressionTrainer/LightGBMRegressionTrainer.csproj" Id="bbbf6e00-1b69-4fb2-ae00-530ca48a67d7" />
   <Project Path="MQTTChangePointDetection/MQTTChangePointDetection.csproj" />
-  <Project Path="MQTTCLientCodeLoopback/MQTTCLientCodeLoopback.csproj" Id="631e6dcd-a635-4d0e-a6ea-302f56f1f704" />
+  <Project Path="MQTTClientCodeLoopback/MQTTClientCodeLoopback.csproj" Id="631e6dcd-a635-4d0e-a6ea-302f56f1f704" DisplayName="MQTTClientCodeLoopback" />
   <Project Path="MQTTClientCSScriptDynamicLoadingLoopback/MQTTClientCSScriptDynamicLoadingLoopback.csproj" Id="3ed7de4f-cfc1-46ba-855c-7e267e39c41c" />
   <Project Path="MQTTClientCSScriptLoopback/MQTTClientCSScriptLoopback.csproj" Id="4ec2ca77-a732-4ce8-96f7-2b3cd785d748" />
   <Project Path="MQTTLightGbm/MQTTLightGBM.csproj" Id="dc6d5536-297b-455f-93d0-4dd30ed3d3a2" />
